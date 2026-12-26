@@ -1,7 +1,7 @@
 from pathlib import Path
 
 
-ENTRY = "I ate the last mince pie to get one Christmas photo with everyone's eyes open, and Dad hasn't blinked in 32 gigabytes."
+ENTRY = "I ate the last mince pie because Lucy asked me to scan Santa's bite marks and the prime suspect was buttering her toast."
 
 
 if __name__ == "__main__":
